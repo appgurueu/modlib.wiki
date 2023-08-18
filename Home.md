@@ -21,7 +21,7 @@ _modules used for reading and writing files_
 
 * **minetest/obj**\
 .obj model file reader
-* **minetest/media**\
+* **[minetest/media](https://github.com/appgurueu/modlib/wiki/Misc-modules#minetestmedia)**\
 accurately find media files by name
 * **b3d**\
 .b3d file reader (and writer)
