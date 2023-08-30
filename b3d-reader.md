@@ -86,5 +86,4 @@ Bones contain the `bone` table. This is simply a list of vertices and their resp
 }
 ```
 ## Mesh chunk
-
-...
+(no docs)
