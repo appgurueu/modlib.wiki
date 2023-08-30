@@ -64,17 +64,17 @@ keyframes are data structures that tell us about the animations of a node. They'
 a simple empty keyframe table, the index in the table starts with the lowest frame.
 ```
 position = {0,0,0}
-rotation = {0,0,0,1} -- a null frame
+rotation = {0,0,0,1}
 scale = {1,1,1}
 frame = 0
 ```
 also note that (for some forsaken reason) Green's b3d exporter (or Modlib) populates EVERY keyframe instead of them being actual keyframes, so it's more like just regular frames. 
 
-## Bone node
-Bones contain the `bone` table. This is simply a list of vertices 
+## Bone chunk
+Bones contain the `bone` table. This is simply a list of vertices and their respective weights in relation to the bone. These vertices will be of the nearest parent mesh.
 
-## Meshes as nodes
+## Mesh chunk
 
 ## Root node
-The node is at the forefront of the entire, it will typically contain a mesh
+The node is at the forefront of the entire, it will typically be empty or contain a mesh.
 
