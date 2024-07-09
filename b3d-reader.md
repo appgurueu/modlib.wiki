@@ -39,9 +39,9 @@ they just don't have anything in their "bone table" (see Bones as Nodes).
 
 ## Nodes 
 
-Nodes are what makes up the structure of a b3d, there's really only a few things outside of nodes that exist [link], and that's above the root nodes. A node may contain several different tables containing attributes, however typically there's only really three types of nodes with their own different tables they use for our intents and purposes. 
+Nodes are what makes up the structure of a b3d. A node may contain several different tables containing attributes, however typically there's only really three types of nodes with their own different tables they use for our intents and purposes. 
 
-There's the `root node` the `bone node` and the `mesh node`. The root node (as we've seen) may be it's own sort of empty structure, or a mesh. Really there's no such think as a "bone", "root" or "mesh" node. But for our purposes they're all defined by if they contain a `bone` or a `mesh` table, or for roots- neither. It's possible that you run into empty "pivot" nodes within our structure outside of the root, meaning a node that contains neither a bone or a mesh.
+There's the `root node` the `bone node` and the `mesh node`. The root node (as we've seen) may be it's own sort of empty structure, or a mesh. The root node of modlib's b3d is indexed by the name node, i.e. `b3d.node`. Really there's no such think as a "bone", "root" or "mesh" node. But for our purposes they're all defined by if they contain a `bone` or a `mesh` table, or for roots- neither. It's possible that you run into empty "pivot" nodes within our structure outside of the root, meaning a node that contains neither a bone or a mesh. This is essentially what a root node is.
 
 A node will always contain these things:
 
